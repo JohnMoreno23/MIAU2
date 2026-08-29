@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MIAU — O universo felino em uma página</title>
+  <meta name="description" content="Landing page ultramoderna sobre gatos: frajolas, siameses, gatos pretos e brancos. Carrossel de raças, galeria de fotos e curiosidades.">
+  <meta property="og:title" content="MIAU — O universo felino">
+  <meta property="og:description" content="Frajolas, siameses, pretos e brancos: conheça o fascínio de cada pelagem.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/tuxedo-george.jpg">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="theme-color" content="#0a080c">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐱</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#inicio">Pular para o conteúdo</a>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#inicio" class="nav__brand" aria-label="MIAU — voltar ao início">
+        <span class="nav__brand-mark">M</span>
+        <span class="nav__brand-text">MIAU<span class="nav__brand-dot">.</span></span>
+      </a>
+      <nav class="nav__menu" id="navMenu" aria-label="Navegação principal">
+        <a href="#racas" class="nav__link">Raças</a>
+        <a href="#sobre" class="nav__link">Por que gatos</a>
+        <a href="#galeria" class="nav__link">Galeria</a>
+        <a href="#curiosidades" class="nav__link">Curiosidades</a>
+        <a href="#adote" class="nav__link nav__link--cta">Adotar</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="inicio">
+
+    <section class="hero">
+      <div class="hero__orb hero__orb--one" aria-hidden="true"></div>
+      <div class="hero__orb hero__orb--two" aria-hidden="true"></div>
+      <div class="hero__grain" aria-hidden="true"></div>
+
+      <div class="hero__grid">
+        <div class="hero__content">
+          <p class="hero__tag reveal">🐾 O universo felino em um só lugar</p>
+          <h1 class="hero__title reveal">
+            Frajolas, siameses,<br>
+            <span class="hero__grad">pretos e brancos</span>
+          </h1>
+          <p class="hero__sub reveal">
+            Cada pelagem esconde uma personalidade única. Navegue pelo mundo dos gatos,
+            descubra curiosidades e apaixone-se — porque adotar um gato é sempre a melhor decisão.
+          </p>
+          <div class="hero__actions reveal">
+            <a href="#galeria" class="btn btn--primary">Ver galeria <span aria-hidden="true">→</span></a>
+            <a href="#adote" class="btn btn--ghost">Quero adotar</a>
+          </div>
+          <ul class="hero__stats reveal">
+            <li>
+              <strong data-count="750">0</strong><span>horas ronronadas</span>
+            </li>
+            <li>
+              <strong data-count="4">0</strong><span>grupos de pelagem</span>
+            </li>
+            <li>
+              <strong data-count="100">0</strong><span>% de amor</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__visual reveal">
+          <figure class="hero__card hero__card--main">
+            <img src="assets/img/siamese-01.jpg" alt="Gato siamês com pelagem creme e pontos escuros" width="900" height="1200" loading="eager">
+          </figure>
+          <figure class="hero__card hero__card--stack">
+            <img src="assets/img/tuxedo-george.jpg" alt="Gato frajola preto e branco posando como modelo" width="900" height="900" loading="lazy">
+          </figure>
+          <span class="hero__chip">🐈‍⬛ +1 título de <em>melhor bichano</em></span>
+        </div>
+      </div>
+
+      <div class="hero__scroll" aria-hidden="true">
+        <span>role para descer</span>
+        <span class="hero__scroll-line"></span>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track" id="marqueeTrack">
+        <span>FRAJOLA</span><i>·</i>
+        <span>SIAMÊS</span><i>·</i>
+        <span>GATO PRETO</span><i>·</i>
+        <span>GATO BRANCO</span><i>·</i>
+        <span>RONRON</span><i>·</i>
+        <span>BIGODE</span><i>·</i>
+      </div>
+    </div>
+
+    <section class="racas section" id="racas">
+      <div class="section__head reveal">
+        <p class="section__eyebrow">Os protagonistas</p>
+        <h2 class="section__title">Conheça as <span class="hero__grad">4 pelagens</span> do seu coração</h2>
+        <p class="section__lead">
+          Independe da pelagem: quando o gato escolhe você, o contrato é vitalício. A partir daí, é só amor (e um ronron que não desliga).
+        </p>
+      </div>
+
+      <div class="carousel" id="breedCarousel" role="region" aria-roledescription="carrossel" aria-label="Carrossel de raças">
+        <div class="carousel__viewport">
+          <ul class="carousel__track" id="breedTrack">
+
+            <li class="breed-card" data-index="0" role="group" aria-roledescription="slide">
+              <div class="breed-card__media">
+                <img src="assets/img/tuxedo-george.jpg" alt="Gato frajola com terno preto e branco natural" width="900" height="900" loading="lazy">
+                <span class="breed-card__tag">FRAJOLA</span>
+              </div>
+              <div class="breed-card__body">
+                <h3>Frajola</h3>
+                <p>O gato de terno e gravata. Elegância pura com bigode de detetive. Quem vê cara, não vê que eles são os mais carinhosos da festa.</p>
+                <ul class="breed-card__traits">
+                  <li>Elegante</li>
+                  <li>Palhaço</li>
+                  <li>Fiel</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="breed-card" data-index="1" role="group" aria-roledescription="slide">
+              <div class="breed-card__media">
+                <img src="assets/img/siamese-01.jpg" alt="Gato siamês clássico de olhos azuis e pontos escuros" width="900" height="1200" loading="lazy">
+                <span class="breed-card__tag">SIAMÊS</span>
+              </div>
+              <div class="breed-card__body">
+                <h3>Siamês</h3>
+                <p>Voz alta e opinião formada. O siamês não é um gato: é um comentarista da sua vida. Conversa, cobra e ama sem limites.</p>
+                <ul class="breed-card__traits">
+                  <li>Tagarela</li>
+                  <li>Inteligente</li>
+                  <li>Grude</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="breed-card" data-index="2" role="group" aria-roledescription="slide">
+              <div class="breed-card__media">
+                <img src="assets/img/black-lilith.jpg" alt="Gato preto de olhos dourados observando tudo ao redor" width="1100" height="1100" loading="lazy">
+                <span class="breed-card__tag">GATO PRETO</span>
+              </div>
+              <div class="breed-card__body">
+                <h3>Gato preto</h3>
+                <p>Símbolo de mistério e, na verdade, de sorte. São adotados até 13% menos. Mas quem conhece, sabe: puro amor em pelagem de carvão.</p>
+                <ul class="breed-card__traits">
+                  <li>Sortudo</li>
+                  <li>Misterioso</li>
+                  <li>Doce</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="breed-card" data-index="3" role="group" aria-roledescription="slide">
+              <div class="breed-card__media">
+                <img src="assets/img/white-oddeye.jpg" alt="Gato branco extremamente elegante de olhos desiguais" width="1100" height="1100" loading="lazy">
+                <span class="breed-card__tag">GATO BRANCO</span>
+              </div>
+              <div class="breed-card__body">
+                <h3>Gato branco</h3>
+                <p>Universal, símbolo de pureza. Podem ter olhos azuis, verdes ou díspares — e toda a pose de quem sabe que é lindo.</p>
+                <ul class="breed-card__traits">
+                  <li>Sereno</li>
+                  <li>Raro</li>
+                  <li>Puro</li>
+                </ul>
+              </div>
+            </li>
+
+          </ul>
+        </div>
+
+        <div class="carousel__bar">
+          <button class="carousel__arrow" id="prevBreed" aria-label="Slide anterior">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <div class="carousel__dots" id="breedDots" role="tablist" aria-label="Escolher slide"></div>
+          <button class="carousel__arrow" id="nextBreed" aria-label="Próximo slide">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="sobre section" id="sobre">
+      <div class="section__head reveal">
+        <p class="section__eyebrow">Por que gatos</p>
+        <h2 class="section__title">Terapia em <span class="hero__grad">quatro patas</span></h2>
+      </div>
+      <div class="sobre__grid">
+        <article class="feat reveal">
+          <span class="feat__icon" aria-hidden="true">❤️</span>
+          <h3>Amor sem condição</h3>
+          <p>Ronronar reduz o estresse e a pressão. Um gato no colo é um remédio que não precisa de receita.</p>
+        </article>
+        <article class="feat reveal">
+          <span class="feat__icon" aria-hidden="true">🎭</span>
+          <h3>Personalidade única</h3>
+          <p>Cada pelagem — do frajola ao branco — esconde um temperamento. Conviver com gato é estudar comportamento.</p>
+        </article>
+        <article class="feat reveal">
+          <span class="feat__icon" aria-hidden="true">🎵</span>
+          <h3>Silêncio musical</h3>
+          <p>Menos miado não significa menos carinho. Gatos comunicam com o corpo, a cauda e o olhar.</p>
+        </article>
+        <article class="feat reveal">
+          <span class="feat__icon" aria-hidden="true">🗓️</span>
+          <h3>Amigos para a vida</h3>
+          <p>Com boa alimentação e carinho, vivem 15+ anos de fidelidade felina. A amizade é para sempre.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="galeria section" id="galeria">
+      <div class="section__head reveal">
+        <p class="section__eyebrow">Galeria felina</p>
+        <h2 class="section__title">O álbum dos <span class="hero__grad">bigodes</span></h2>
+      </div>
+
+      <div class="galeria__filters reveal" role="tablist" aria-label="Filtrar galeria">
+        <button class="galeria__filter is-active" data-filter="all" role="tab" aria-selected="true">Todas</button>
+        <button class="galeria__filter" data-filter="frajola" role="tab" aria-selected="false">Frajolas</button>
+        <button class="galeria__filter" data-filter="siamês" role="tab" aria-selected="false">Siameses</button>
+        <button class="galeria__filter" data-filter="preto" role="tab" aria-selected="false">Pretos</button>
+        <button class="galeria__filter" data-filter="branco" role="tab" aria-selected="false">Brancos</button>
+      </div>
+
+      <ul class="galeria__grid" id="galleryGrid">
+        <li class="galeria__item" data-cats="frajola">
+          <button class="galeria__card" data-full="assets/img/tuxedo-george.jpg" data-caption="Tuxedo class: o frajola no auge da elegância" aria-label="Ampliar foto: frajola">
+            <img src="assets/img/tuxedo-george.jpg" alt="Frajola preto e branco com expressão de modelo" width="900" height="900" loading="lazy">
+          </button>
+        </li>
+        <li class="galeria__item" data-cats="siamês">
+          <button class="galeria__card" data-full="assets/img/siamese-02.jpg" data-caption="Olhar de bagunça assegurada" aria-label="Ampliar foto: siamês vesgo">
+            <img src="assets/img/siamese-02.jpg" alt="Siamês clássico com olhar charmoso" width="900" height="1200" loading="lazy">
+          </button>
+        </li>
+        <li class="galeria__item" data-cats="preto">
+          <button class="galeria__card" data-full="assets/img/black-panoramio.jpg" data-caption="Pelagem de carvão, olhar de ouro" aria-label="Ampliar foto: gato preto">
+            <img src="assets/img/black-panoramio.jpg" alt="Gato preto fotografado de perfil" width="900" height="900" loading="lazy">
+          </button>
+        </li>
+        <li class="galeria__item" data-cats="branco">
+          <button class="galeria__card" data-full="assets/img/white-belarus.jpg" data-caption="Branco é a cor do silêncio elegante" aria-label="Ampliar foto: gato branco">
+            <img src="assets/img/white-belarus.jpg" alt="Gato branco com pelagem impecável" width="900" height="900" loading="lazy">
+          </button>
+        </li>
+        <li class="galeria__item" data-cats="frajola">
+          <button class="galeria__card" data-full="assets/img/tuxedo-matias.jpg" data-caption="Frajola em modo observação estratégica" aria-label="Ampliar foto: frajola">
+            <img src="assets/img/tuxedo-matias.jpg" alt="Frajola sentado, atento, em fundo neutro" width="900" height="900" loading="lazy">
+          </button>
+        </li>
+        <li class="galeria__item" data-cats="siamês">
+          <button class="galeria__card" data-full="assets/img/siamese-03.jpg" data-caption="Siamês em pose digna de vitrine" aria-label="Ampliar foto: siamês">
+            <img src="assets/img/siamese-03.jpg" alt="Siamês com pontos escuros e olhos azuis" width="900" height="1200" loading="lazy">
+          </button>
+        </li>
+        <li class="galeria__item" data-cats="preto">
+          <button class="galeria__card" data-full="assets/img/black-sofa.jpg" data-caption="Derrotado pelo conforto do sofá" aria-label="Ampliar foto: gato preto no sofá">
+            <img src="assets/img/black-sofa.jpg" alt="Gato preto enrolado no sofá, sonolento" width="900" height="900" loading="lazy">
+          </button>
+        </li>
+        <li class="galeria__item" data-cats="branco">
+          <button class="galeria__card" data-full="assets/img/white-02.jpg" data-caption="Olhar que vende qualquer coração" aria-label="Ampliar foto: gato branco">
+            <img src="assets/img/white-02.jpg" alt="Gato branco olhando para a câmera" width="1100" height="1100" loading="lazy">
+          </button>
+        </li>
+        <li class="galeria__item" data-cats="siamês">
+          <button class="galeria__card" data-full="assets/img/siamese-04.jpg" data-caption="Blue point: azul nos pontos, azul nos olhos" aria-label="Ampliar foto: siamês blue point">
+            <img src="assets/img/siamese-04.jpg" alt="Siamês blue point de pelagem clara" width="900" height="900" loading="lazy">
+          </button>
+        </li>
+        <li class="galeria__item" data-cats="frajola">
+          <button class="galeria__card" data-full="assets/img/tuxedo-socks.jpg" data-caption="Socks, o frajola mais famoso da Casa Branca" aria-label="Ampliar foto: Socks, gato frajola">
+            <img src="assets/img/tuxedo-socks.jpg" alt="Frajola de casaco preto e meias brancas" width="900" height="1200" loading="lazy">
+          </button>
+        </li>
+        <li class="galeria__item" data-cats="preto">
+          <button class="galeria__card" data-full="assets/img/black-lilith.jpg" data-caption="Esse não traz azar: traz presença" aria-label="Ampliar foto: gato preto">
+            <img src="assets/img/black-lilith.jpg" alt="Gato preto imponente com olhos dourados" width="1100" height="1100" loading="lazy">
+          </button>
+        </li>
+        <li class="galeria__item" data-cats="branco">
+          <button class="galeria__card" data-full="assets/img/white-june.jpg" data-caption="Um olho azul, um olho verde, zero neutralidade" aria-label="Ampliar foto: gato branco de olhos díspares">
+            <img src="assets/img/white-june.jpg" alt="Gato branco de olhos díspares, azul e verde" width="900" height="900" loading="lazy">
+          </button>
+        </li>
+        <li class="galeria__item" data-cats="frajola">
+          <button class="galeria__card" data-full="assets/img/tuxedo-tabby.jpg" data-caption="Frajola com leve toque de tabby malhado" aria-label="Ampliar foto: frajola malhado">
+            <img src="assets/img/tuxedo-tabby.jpg" alt="Frajola com padrão de terno e malhado" width="900" height="900" loading="lazy">
+          </button>
+        </li>
+        <li class="galeria__item" data-cats="siamês">
+          <button class="galeria__card" data-full="assets/img/siamese-05.jpg" data-caption="Chocolate point: doce e dramático" aria-label="Ampliar foto: siamês chocolate point">
+            <img src="assets/img/siamese-05.jpg" alt="Siamês chocolate point, pelagem creme e pontos marrons" width="900" height="900" loading="lazy">
+          </button>
+        </li>
+        <li class="galeria__item" data-cats="siamês">
+          <button class="galeria__card" data-full="assets/img/siamese-06.jpg" data-caption="Siamês em alta definição e boa pose" aria-label="Ampliar foto: siamês em HD">
+            <img src="assets/img/siamese-06.jpg" alt="Siamês de olhar azul nítido em close" width="900" height="900" loading="lazy">
+          </button>
+        </li>
+        <li class="galeria__item" data-cats="siamês">
+          <button class="galeria__card" data-full="assets/img/siamese-01.jpg" data-caption="O clássico que nunca sai de moda" aria-label="Ampliar foto: siamês">
+            <img src="assets/img/siamese-01.jpg" alt="Siamês clássico em retrato vertical" width="900" height="1200" loading="lazy">
+          </button>
+        </li>
+        <li class="galeria__item" data-cats="branco">
+          <button class="galeria__card" data-full="assets/img/white-oddeye.jpg" data-caption="Branco + olhos díspares = carisma infinito" aria-label="Ampliar foto: gato branco de olhos díspares">
+            <img src="assets/img/white-oddeye.jpg" alt="Gato branco elegante com olhos de cores diferentes" width="1100" height="1100" loading="lazy">
+          </button>
+        </li>
+      </ul>
+    </section>
+
+    <section class="curiosidades section" id="curiosidades">
+      <div class="section__head reveal">
+        <p class="section__eyebrow">Ficha técnica felina</p>
+        <h2 class="section__title">Curiosidades que <span class="hero__grad">mi-tam</span></h2>
+      </div>
+      <div class="curiosidades__list">
+        <article class="info reveal">
+          <span class="info__num">01</span>
+          <div>
+            <h3>O frajola é um gentleman</h3>
+            <p>O gato preto e branco ganhou o apelido por parecer um smoking. No mundo todo, é um dos padrões mais adorados.</p>
+          </div>
+        </article>
+        <article class="info reveal">
+          <span class="info__num">02</span>
+          <div>
+            <h3>O siamês conversa muito</h3>
+            <p>Robusto, vocal e apegado: o siamês é conhecido por "responder" quando você fala com ele.</p>
+          </div>
+        </article>
+        <article class="info reveal">
+          <span class="info__num">03</span>
+          <div>
+            <h3>Gato preto dá sorte</h3>
+            <p>Em vários países, cruzar com um gato preto é sinal de boa sorte. Adote um e seja sortudo todos os dias.</p>
+          </div>
+        </article>
+        <article class="info reveal">
+          <span class="info__num">04</span>
+          <div>
+            <h3>Branco, a cor da elegância</h3>
+            <p>Gatos brancos podem ter olhos azuis, verdes ou díspares — um verdadeiro raro clássico felino.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="adote section" id="adote">
+      <div class="adote__card reveal">
+        <div class="hero__orb hero__orb--one" aria-hidden="true"></div>
+        <h2 class="section__title">Abre espaço no sofá.<br><span class="hero__grad">Salva um gatinho.</span></h2>
+        <p>Adotação muda duas vidas: a sua e a dele. Procure um abrigo perto de você.</p>
+        <div class="hero__actions">
+          <a href="#inicio" class="btn btn--light">Achar um abrigo <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <a href="#inicio" class="nav__brand">
+        <span class="nav__brand-mark">M</span>
+        <span class="nav__brand-text">MIAU<span class="nav__brand-dot">.</span></span>
+      </a>
+      <p class="footer__note">Feito com <span aria-hidden="true">🐾</span> para todos os gatos — frajolos, siameses, pretos e brancos.</p>
+      <p class="footer__meta">Fotos: <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a> · <span id="year"></span></p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <div class="lightbox__backdrop" data-close aria-hidden="true"></div>
+    <figure class="lightbox__panel" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption">
+      <button class="lightbox__close" data-close aria-label="Fechar (Esc)">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <button class="lightbox__prev" id="lbPrev" aria-label="Foto anterior">
+        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <img class="lightbox__img" id="lightboxImg" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="">
+      <button class="lightbox__next" id="lbNext" aria-label="Próxima foto">
+        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+      </button>
+      <figcaption class="lightbox__caption" id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <noscript>
+    <p style="padding:1rem;text-align:center;background:#110b0e;color:#f5ede6">Ative o JavaScript para ver o carrossel, a galeria e as animações.</p>
+  </noscript>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
